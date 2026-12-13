@@ -33,7 +33,7 @@ const FAQ = [
   {
     question: 'Does it track me?',
     answer:
-      'KanjiForge uses PostHog for anonymous product analytics — page views and interaction events, not what you study. Your kanji, decks, and review history stay on your device unless you opt into account sync. See the Privacy page for details.',
+      'KanjiForge uses Vercel Web Analytics to count page views and Speed Insights to measure performance. Your kanji, decks, and review history stay on your device unless you opt into account sync. See the Privacy page for details.',
   },
 ] as const
 
