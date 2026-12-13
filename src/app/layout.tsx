@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from 'next'
 import { Fraunces, JetBrains_Mono, Public_Sans } from 'next/font/google'
 import './globals.css'
 import './japanese-fonts.css'
-import { PostHogInit } from '@/features/analytics/posthog-init'
+import { AnalyticsMetrics } from '@/features/analytics/analytics'
 import { ThemeController } from '@/features/settings/theme-controller'
 import { THEME_INIT_SCRIPT } from '@/features/settings/theme-script'
 import { PwaRegistration } from '@/pwa'
@@ -144,7 +144,7 @@ export default function RootLayout({
       <body>
         <ThemeController />
         <PwaRegistration />
-        <PostHogInit />
+        <AnalyticsMetrics />
         {children}
       </body>
     </html>

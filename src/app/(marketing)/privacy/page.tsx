@@ -20,21 +20,11 @@ export default function PrivacyPage(): React.ReactElement {
         <section>
           <h2 className="font-semibold">Product analytics</h2>
           <p className="text-muted-foreground mt-2">
-            KanjiForge uses{' '}
-            <a
-              href="https://posthog.com"
-              rel="noreferrer"
-              target="_blank"
-              className="text-primary underline"
-            >
-              PostHog
-            </a>{' '}
-            to understand how the app is used — page views and interaction
-            events such as clicks. This never includes the kanji, decks, or
-            sentences you study, and never includes your account credentials.
-            Autocaptured text and element attributes are masked, and session
-            recording is disabled. KanjiForge runs no advertising or third-party
-            tracking beyond this.
+            KanjiForge uses Vercel Web Analytics to count page views and Speed
+            Insights to measure page performance. Page paths can include the
+            kanji you look up. We remove query strings and fragments before
+            sending these metrics. We do not record sessions or send your review
+            history.
           </p>
         </section>
 
